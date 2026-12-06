@@ -17,6 +17,9 @@
     "url": "https://github.com/adlerjohn/inflate-sol/issues"
   },
   "homepage": "https://github.com/adlerjohn/inflate-sol#readme",
+  "overrides": {
+    "lodash": "4.18.1"
+  },
   "devDependencies": {
     "@nomiclabs/hardhat-ethers": "^2.0.1",
     "@nomiclabs/hardhat-waffle": "^2.0.1",
